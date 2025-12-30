@@ -1,0 +1,26 @@
+🔹 config/
+Database connection
+Environment setup
+
+🔹 models/
+MongoDB schemas (User, Product, etc.)
+Defines data structure
+
+🔹 controllers/
+Handles request & response
+Contains CRUD logic
+
+🔹 routes/
+Defines API endpoints
+Connects routes → controllers
+
+🔹 middlewares/
+Error handling
+Auth (JWT later)
+
+🔹 app.js
+Express configuration
+Middleware setup
+
+🔹 server.js
+Starts the server
